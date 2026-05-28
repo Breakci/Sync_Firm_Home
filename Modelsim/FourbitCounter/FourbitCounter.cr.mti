@@ -1,0 +1,8 @@
+C:/Users/DELL/Documents/SV_CODE/FourBitCounter_tb.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/DELL/Documents/SV_CODE/FourBitCounter_tb.sv
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module tb_counter
+
+Top level modules:
+	tb_counter
+
+} {} {}}

@@ -1,0 +1,167 @@
+m255
+K4
+z2
+!s11e vcom 2020.4 2020.10, Oct 13 2020
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Program Files/modeltech64_10.4/examples
+T_opt
+!s110 1770014874
+V>SUQIH@HZOJ6]hJSSadZV0
+04 10 4 work tb_counter fast 0
+=1-7486e23451ef-6980489a-1ca-505c
+Z1 o-quiet -auto_acc_if_foreign -work work
+Z2 tCvgOpt 0
+n@_opt
+Z3 OL;O;2020.4;71
+R0
+T_opt1
+!s110 1769756671
+V`ZFGXYclT=bgQOhlXR3]I0
+04 12 4 work nand_gate_tb fast 0
+=1-7486e23451ef-697c57ff-15e-4808
+o-quiet -auto_acc_if_foreign -work work +acc
+R2
+n@_opt1
+R3
+R0
+T_opt2
+!s110 1770014126
+V22^jYRBGlLibj6Az;d<7X2
+04 14 4 work FourBitCounter fast 0
+=1-7486e23451ef-698045ad-2c4-33bc
+R1
+R2
+n@_opt2
+R3
+R0
+vEncoder
+Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+!s110 1770011094
+!i10b 1
+!s100 WFZhjU7cC8Q42jY8ZJL<03
+Z5 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ihb^7MKFEnNQokE6[b=WXT2
+S1
+Z6 dC:/Users/DELL/Documents/Modelsim/nand_gate
+w1770011088
+8C:/Users/DELL/Documents/SV_CODE/Encoder.sv
+FC:/Users/DELL/Documents/SV_CODE/Encoder.sv
+!i122 13
+L0 23 20
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2020.4;71
+r1
+!s85 0
+31
+!s108 1770011094.000000
+!s107 C:/Users/DELL/Documents/SV_CODE/Encoder.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/DELL/Documents/SV_CODE/Encoder.sv|
+!i113 0
+Z9 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@encoder
+vFourBitCounter
+R4
+Z10 !s110 1770015254
+!i10b 1
+!s100 zAUAeFUEWciSze[YgQ73b1
+R5
+I5COO>4NBh:8gRigU1?O>e3
+S1
+R6
+w1770015086
+8C:/Users/DELL/Documents/SV_CODE/4_bit_conter.sv
+FC:/Users/DELL/Documents/SV_CODE/4_bit_conter.sv
+!i122 31
+L0 3 14
+R7
+R8
+r1
+!s85 0
+31
+Z11 !s108 1770015254.000000
+!s107 C:/Users/DELL/Documents/SV_CODE/4_bit_conter.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/DELL/Documents/SV_CODE/4_bit_conter.sv|
+!i113 0
+R9
+R2
+n@four@bit@counter
+vnand_gate
+R4
+Z12 !s110 1769756660
+R7
+r1
+!s85 0
+!i10b 1
+!s100 _H6gEfFH6RXDS:H3Q1`ZP1
+IinP;0z7711Pc^liE2g9NU3
+S1
+R6
+w1769594525
+8C:/Users/DELL/Documents/Modelsim/nand_gate/nand_gate.sv
+FC:/Users/DELL/Documents/Modelsim/nand_gate/nand_gate.sv
+!i122 11
+L0 3 7
+R8
+31
+Z13 !s108 1769756660.000000
+!s107 C:/Users/DELL/Documents/Modelsim/nand_gate/nand_gate.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/DELL/Documents/Modelsim/nand_gate/nand_gate.sv|
+!i113 0
+R9
+R2
+vnand_gate_tb
+R4
+R12
+R7
+r1
+!s85 0
+!i10b 1
+!s100 ATKDhk6KOSa<YX1@8MFm`0
+IOR9ioc]a`J;`MfB<6z_<k1
+S1
+R6
+w1769756655
+8C:/Users/DELL/Documents/Modelsim/nand_gate/nand_gate_tb.sv
+FC:/Users/DELL/Documents/Modelsim/nand_gate/nand_gate_tb.sv
+!i122 12
+L0 3 22
+R8
+31
+R13
+!s107 C:/Users/DELL/Documents/Modelsim/nand_gate/nand_gate_tb.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/DELL/Documents/Modelsim/nand_gate/nand_gate_tb.sv|
+!i113 0
+R9
+R2
+vtb_counter
+R4
+R10
+!i10b 1
+!s100 F?R6nO0eP8Z:RVWERj:Pl2
+R5
+IjRBk`Rd_3K6lMlhJRhJU>1
+S1
+R6
+w1770015085
+8C:/Users/DELL/Documents/SV_CODE/FourBitCounter_tb.sv
+FC:/Users/DELL/Documents/SV_CODE/FourBitCounter_tb.sv
+!i122 32
+L0 3 39
+R7
+R8
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/DELL/Documents/SV_CODE/FourBitCounter_tb.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/DELL/Documents/SV_CODE/FourBitCounter_tb.sv|
+!i113 0
+R9
+R2

@@ -1,0 +1,56 @@
+# Compile of nand_gate.sv was successful.
+# Compile of nand_gate_tb.sv failed with 1 errors.
+# 2 compiles, 1 failed with 1 error.
+# Compile of nand_gate.sv was successful.
+# Compile of nand_gate_tb.sv failed with 1 errors.
+# 2 compiles, 1 failed with 1 error.
+# Compile of nand_gate.sv was successful.
+# Compile of nand_gate_tb.sv failed with 1 errors.
+# 2 compiles, 1 failed with 1 error.
+# Compile of nand_gate.sv was successful.
+# Compile of nand_gate_tb.sv failed with 1 errors.
+# 2 compiles, 1 failed with 1 error.
+# Compile of nand_gate.sv was successful.
+# Compile of nand_gate_tb.sv failed with 1 errors.
+# 2 compiles, 1 failed with 1 error.
+# Compile of nand_gate.sv was successful.
+# Compile of nand_gate_tb.sv failed with 1 errors.
+# Compile of nand_gate_tb.sv was successful.
+vsim -gui work.nand_gate_tb
+# vsim -gui 
+# Start time: 17:56:03 on Jan 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# ** Fatal: Internal Error - vopt returned success but vsim could not find a design to simulate!. Please contact customer support for further assistance.
+# 
+# Error loading design
+vsim -gui work.nand_gate work.nand_gate_tb
+# vsim 
+# Start time: 17:57:42 on Jan 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# ** Fatal: Internal Error - vopt returned success but vsim could not find a design to simulate!. Please contact customer support for further assistance.
+# 
+# Error loading design
+# Compile of nand_gate.sv was successful.
+# Compile of nand_gate_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.nand_gate_tb
+# vsim 
+# Start time: 17:59:35 on Jan 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# ** Fatal: Internal Error - vopt returned success but vsim could not find a design to simulate!. Please contact customer support for further assistance.
+# 
+# Error loading design
+# Compile of nand_gate.sv was successful.
+# Compile of nand_gate_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.nand_gate_tb
+# vsim 
+# Start time: 18:02:24 on Jan 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# 
+# ** Fatal: Internal Error - vopt returned success but vsim could not find a design to simulate!. Please contact customer support for further assistance.
+# 
+# Error loading design

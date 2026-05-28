@@ -1,0 +1,270 @@
+/*
+
+Xilinx Vivado v2019.1 (64-bit) [Major: 2019, Minor: 1]
+SW Build: 2552052 on Fri May 24 14:49:42 MDT 2019
+IP Build: 2548770 on Fri May 24 18:01:18 MDT 2019
+
+Process ID (PID): 4616
+License: Customer
+
+Current time: 	Tue Dec 12 15:57:30 CST 2023
+Time zone: 	China Standard Time (Asia/Shanghai)
+
+OS: Windows 10
+OS Version: 10.0
+OS Architecture: amd64
+Available processors (cores): 4
+
+Screen size: 1366x768
+Screen resolution (DPI): 100
+Available screens: 1
+Available disk space: 31 GB
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+
+Java version: 	9.0.4 64-bit
+Java home: 	D:/Xilinx/Vivado/2019.1/tps/win64/jre9.0.4
+Java executable location: 	D:/Xilinx/Vivado/2019.1/tps/win64/jre9.0.4/bin/java.exe
+Java initial memory (-Xms): 	128 MB
+Java maximum memory (-Xmx):	 3 GB
+
+
+User name: 	Administrator
+User home directory: C:/Users/Administrator
+User working directory: E:/document/JW2/JW3119E_ADC_FETCHER
+User country: 	CN
+User language: 	zh
+User locale: 	zh_CN
+
+RDI_BASEROOT: D:/Xilinx/Vivado
+HDI_APPROOT: D:/Xilinx/Vivado/2019.1
+RDI_DATADIR: D:/Xilinx/Vivado/2019.1/data
+RDI_BINDIR: D:/Xilinx/Vivado/2019.1/bin
+
+Vivado preferences file location: C:/Users/Administrator/AppData/Roaming/Xilinx/Vivado/2019.1/vivado.xml
+Vivado preferences directory: C:/Users/Administrator/AppData/Roaming/Xilinx/Vivado/2019.1/
+Vivado layouts directory: C:/Users/Administrator/AppData/Roaming/Xilinx/Vivado/2019.1/layouts
+PlanAhead jar file location: 	D:/Xilinx/Vivado/2019.1/lib/classes/planAhead.jar
+Vivado log file location: 	E:/document/JW2/JW3119E_ADC_FETCHER/vivado.log
+Vivado journal file location: 	E:/document/JW2/JW3119E_ADC_FETCHER/vivado.jou
+Engine tmp dir: 	E:/document/JW2/JW3119E_ADC_FETCHER/.Xil/Vivado-4616-XTZJ-20211014MA
+
+Xilinx Environment Variables
+----------------------------
+XILINX: D:/Xilinx/Vivado/2019.1/ids_lite/ISE
+XILINX_DSP: D:/Xilinx/Vivado/2019.1/ids_lite/ISE
+XILINX_PLANAHEAD: D:/Xilinx/Vivado/2019.1
+XILINX_SDK: D:/Xilinx/SDK/2019.1
+XILINX_VIVADO: D:/Xilinx/Vivado/2019.1
+XILINX_VIVADO_HLS: D:/Xilinx/Vivado/2019.1
+
+
+GUI allocated memory:	128 MB
+GUI max memory:		3,072 MB
+Engine allocated memory: 543 MB
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// by (cl):  Open Project : addNotify
+// Opening Vivado Project: E:\document\JW2\JW3119E_ADC_FETCHER\JW3119E_ADC_FETCHER.xpr. Version: Vivado v2019.1 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// Tcl Message: open_project E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.xpr 
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 564 MB. GUI used memory: 44 MB. Current time: 12/12/23, 3:57:32 PM CST
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 62 MB (+63021kb) [00:00:29]
+// [Engine Memory]: 600 MB (+477174kb) [00:00:29]
+// [GUI Memory]: 89 MB (+24488kb) [00:00:30]
+// [Engine Memory]: 631 MB (+1755kb) [00:00:32]
+// WARNING: HEventQueue.dispatchEvent() is taking  7116 ms.
+// Tcl Message: open_project E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.xpr 
+// Tcl Message: INFO: [Project 1-313] Project file moved from 'E:/JW_Projects/JW3119E_ADC_FETCHER' since last save. 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2019.1/data/ip'. 
+// WARNING: HEventQueue.dispatchEvent() is taking  1238 ms.
+// Tcl Message: open_project: Time (s): cpu = 00:00:25 ; elapsed = 00:00:17 . Memory (MB): peak = 676.113 ; gain = 102.137 
+// HMemoryUtils.trashcanNow. Engine heap size: 675 MB. GUI used memory: 51 MB. Current time: 12/12/23, 3:57:48 PM CST
+// [Engine Memory]: 675 MB (+13239kb) [00:00:37]
+// Project name: JW3119E_ADC_FETCHER; location: E:/document/JW2/JW3119E_ADC_FETCHER; part: xc7s50fgga484-1
+dismissDialog("Open Project"); // by (cl)
+// [GUI Memory]: 97 MB (+3378kb) [00:00:38]
+// [Engine Memory]: 715 MB (+5870kb) [00:00:42]
+// Tcl Message: update_compile_order -fileset sources_1 
+// WARNING: HEventQueue.dispatchEvent() is taking  1638 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1625 ms.
+// Elapsed time: 183 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, RTL Analysis]", 11, true); // u (O, cl) - Node
+// HMemoryUtils.trashcanNow. Engine heap size: 738 MB. GUI used memory: 50 MB. Current time: 12/12/23, 4:00:53 PM CST
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, RTL Analysis]", 11, true); // u (O, cl) - Node
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, RTL Analysis, Open Elaborated Design]", 12, true); // u (O, cl) - Node
+// Run Command: PAResourceCommand.PACommandNames_GOTO_RTL_DESIGN
+// A (cl): Elaborate Design: addNotify
+// [GUI Memory]: 102 MB (+457kb) [00:03:43]
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (A)
+// by (cl):  Open Elaborated Design : addNotify
+dismissDialog("Elaborate Design"); // A (cl)
+// Tcl Message: synth_design -rtl -name rtl_1 
+// Tcl Message: Command: synth_design -rtl -name rtl_1 Starting synth_design Using part: xc7s50fgga484-1 Top: top 
+// TclEventType: ELABORATE_START
+// HMemoryUtils.trashcanNow. Engine heap size: 990 MB. GUI used memory: 51 MB. Current time: 12/12/23, 4:01:13 PM CST
+// TclEventType: ELABORATE_FINISH
+// HMemoryUtils.trashcanNow. Engine heap size: 1,101 MB. GUI used memory: 51 MB. Current time: 12/12/23, 4:01:28 PM CST
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: POWER_CNS_STALE
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: FLOORPLAN_MODIFY
+// TclEventType: DESIGN_NEW
+// HMemoryUtils.trashcanNow. Engine heap size: 1,145 MB. GUI used memory: 50 MB. Current time: 12/12/23, 4:01:32 PM CST
+// [Engine Memory]: 1,145 MB (+413806kb) [00:04:21]
+// Xgd.load filename: D:/Xilinx/Vivado/2019.1/data/parts/xilinx/spartan7/devint/spartan7/xc7s50/xc7s50.xgd; ZipEntry: xc7s50_detail.xgd elapsed time: 1.1s
+// TclEventType: DESIGN_NEW
+// [GUI Memory]: 120 MB (+13678kb) [00:04:25]
+// [Engine Memory]: 1,221 MB (+19848kb) [00:04:25]
+// TclEventType: HFED_INIT_ROUTE_STORAGE_COMPLETED
+// RouteApi::loadEngineXgd elapsed time: 5.3s
+// Schematic: addNotify
+// WARNING: HEventQueue.dispatchEvent() is taking  4515 ms.
+// Tcl Message: INFO: [Device 21-403] Loading part xc7s50fgga484-1 
+// Tcl Message: --------------------------------------------------------------------------------- 
+// Tcl Message: Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1115.562 ; gain = 177.660 
+// Tcl Message: --------------------------------------------------------------------------------- 
+// Tcl Message: INFO: [Synth 8-6157] synthesizing module 'top' [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/top.v:1] INFO: [Synth 8-6157] synthesizing module 'reset_sync' [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/general_model/reset_sync.v:34] 
+// Tcl Message: 	Parameter SYNC_LEVEL bound to: 3'b010  
+// Tcl Message: INFO: [Synth 8-6155] done synthesizing module 'reset_sync' (1#1) [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/general_model/reset_sync.v:34] INFO: [Synth 8-6157] synthesizing module 'fetcher_top' [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/fetcher_top.v:2] 
+// Tcl Message: 	Parameter IDLE bound to: 2'b00  	Parameter SAMPLE bound to: 2'b10  	Parameter WRITE bound to: 2'b11  
+// Tcl Message: 	Parameter SYNC_LEVEL bound to: 2 - type: integer  	Parameter SYNC_WIDTH bound to: 1 - type: integer  
+// Tcl Message: INFO: [Synth 8-6155] done synthesizing module 'sync_dff' (3#1) [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/general_model/sync_dff.v:34] INFO: [Synth 8-6157] synthesizing module 'posedge_det' [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/general_model/posedge_det.v:34] 
+// Tcl Message: 	Parameter DET_LOW_DFF bound to: 1 - type: integer  	Parameter DET_HIGH_DFF bound to: 1 - type: integer  	Parameter DFF_NUMBER bound to: 5'b00010  
+// Tcl Message: 	Parameter CLK_FRE bound to: 20 - type: integer  	Parameter BAUD_RATE bound to: 115200 - type: integer  	Parameter CYCLE bound to: 173 - type: integer  	Parameter S_IDLE bound to: 1 - type: integer  	Parameter S_START bound to: 2 - type: integer  	Parameter S_REC_BYTE bound to: 3 - type: integer  	Parameter S_STOP bound to: 4 - type: integer  	Parameter S_DATA bound to: 5 - type: integer  
+// Tcl Message: INFO: [Synth 8-5534] Detected attribute (* MARK_DEBUG = "true" *) [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/uart_rx.v:40] INFO: [Synth 8-5534] Detected attribute (* MARK_DEBUG = "true" *) [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/uart_rx.v:51] INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (7#1) [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/uart_rx.v:29] INFO: [Synth 8-6157] synthesizing module 'uart_tx' [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/uart_tx.v:29] 
+// Tcl Message: 	Parameter CLK_FRE bound to: 20 - type: integer  	Parameter BAUD_RATE bound to: 115200 - type: integer  	Parameter CYCLE bound to: 173 - type: integer  	Parameter S_IDLE bound to: 1 - type: integer  	Parameter S_START bound to: 2 - type: integer  	Parameter S_SEND_BYTE bound to: 3 - type: integer  	Parameter S_STOP bound to: 4 - type: integer  
+// Tcl Message: INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (8#1) [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/uart_tx.v:29] INFO: [Synth 8-6157] synthesizing module 'clk_ila' [E:/document/JW2/JW3119E_ADC_FETCHER/.Xil/Vivado-4616-XTZJ-20211014MA/realtime/clk_ila_stub.v:5] INFO: [Synth 8-6155] done synthesizing module 'clk_ila' (9#1) [E:/document/JW2/JW3119E_ADC_FETCHER/.Xil/Vivado-4616-XTZJ-20211014MA/realtime/clk_ila_stub.v:5] INFO: [Synth 8-6155] done synthesizing module 'top' (10#1) [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/jw3119e_adc_fetcher/top.v:1] 
+// Tcl Message: --------------------------------------------------------------------------------- 
+// Tcl Message: Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 1163.742 ; gain = 225.840 
+// Tcl Message: --------------------------------------------------------------------------------- 
+// Tcl Message:  Report Check Netlist:  +------+------------------+-------+---------+-------+------------------+ |      |Item              |Errors |Warnings |Status |Description       | +------+------------------+-------+---------+-------+------------------+ |1     |multi_driven_nets |      0|        0|Passed |Multi driven nets | +------+------------------+-------+---------+-------+------------------+ --------------------------------------------------------------------------------- Start Handling Custom Attributes --------------------------------------------------------------------------------- --------------------------------------------------------------------------------- 
+// Tcl Message: Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 1185.121 ; gain = 247.219 
+// Tcl Message: --------------------------------------------------------------------------------- --------------------------------------------------------------------------------- 
+// Tcl Message: Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 1185.121 ; gain = 247.219 
+// Tcl Message: --------------------------------------------------------------------------------- 
+// Tcl Message: INFO: [Project 1-454] Reading design checkpoint 'e:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/ip/clk_ila/clk_ila.dcp' for cell 'u_clk_ila' INFO: [Project 1-454] Reading design checkpoint 'e:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/ip/fifo_generator_0_1/fifo_generator_0.dcp' for cell 'u_fetcher_top/u_sfifo' INFO: [Netlist 29-17] Analyzing 2869 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 3 CPU seconds INFO: [Project 1-479] Netlist was created with Vivado 2019.1 INFO: [Project 1-570] Preparing netlist for logic optimization 
+// Tcl Message:  Processing XDC Constraints Initializing timing engine Parsing XDC File [e:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/ip/clk_ila/clk_ila_board.xdc] for cell 'u_clk_ila/inst' Finished Parsing XDC File [e:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/ip/clk_ila/clk_ila_board.xdc] for cell 'u_clk_ila/inst' Parsing XDC File [e:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/ip/clk_ila/clk_ila.xdc] for cell 'u_clk_ila/inst' Finished Parsing XDC File [e:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/ip/clk_ila/clk_ila.xdc] for cell 'u_clk_ila/inst' 
+// Tcl Message: INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [e:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/ip/clk_ila/clk_ila.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_propImpl.xdc]. Resolution: To avoid this warning, move constraints listed in [.Xil/top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis. 
+// Tcl Message: Parsing XDC File [e:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/ip/fifo_generator_0_1/fifo_generator_0.xdc] for cell 'u_fetcher_top/u_sfifo/U0' Finished Parsing XDC File [e:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/sources_1/ip/fifo_generator_0_1/fifo_generator_0.xdc] for cell 'u_fetcher_top/u_sfifo/U0' 
+// Tcl Message: INFO: [Timing 38-2] Deriving generated clocks 
+// Tcl Message: Parsing XDC File [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/constrs_1/new/jw3119e_adc_fetcher.xdc] Finished Parsing XDC File [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/constrs_1/new/jw3119e_adc_fetcher.xdc] 
+// Tcl Message: INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [E:/document/JW2/JW3119E_ADC_FETCHER/JW3119E_ADC_FETCHER.srcs/constrs_1/new/jw3119e_adc_fetcher.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_propImpl.xdc]. Resolution: To avoid this warning, move constraints listed in [.Xil/top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis. 
+// Tcl Message: Completed Processing XDC Constraints  
+// Tcl Message: INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s). 
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1339.203 ; gain = 0.000 
+// Tcl Message: INFO: [Project 1-111] Unisim Transformation Summary:   A total of 2048 instances were transformed.   RAM64M => RAM64M (RAMD64E, RAMD64E, RAMD64E, RAMD64E): 1024 instances   RAM64X1D => RAM64X1D (RAMD64E, RAMD64E): 1024 instances  
+// TclEventType: CURR_DESIGN_SET
+// Tcl Message: RTL Elaboration Complete:  : Time (s): cpu = 00:00:34 ; elapsed = 00:00:32 . Memory (MB): peak = 1345.508 ; gain = 407.605 
+// Tcl Message: 45 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered. synth_design completed successfully 
+// Tcl Message: synth_design: Time (s): cpu = 00:00:40 ; elapsed = 00:00:43 . Memory (MB): peak = 1345.508 ; gain = 595.297 
+// 'dR' command handler elapsed time: 45 seconds
+// Elapsed time: 44 seconds
+dismissDialog("Open Elaborated Design"); // by (cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 1,247 MB. GUI used memory: 74 MB. Current time: 12/12/23, 4:01:53 PM CST
+// Elapsed time: 15 seconds
+selectButton(PAResourceCommand.PACommandNames_ZOOM_IN, "Schematic_zoom_in"); // B (f, cl)
+// Run Command: PAResourceCommand.PACommandNames_ZOOM_IN
+// [GUI Memory]: 127 MB (+835kb) [00:04:45]
+// WARNING: HEventQueue.dispatchEvent() is taking  1542 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1554 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1682 ms.
+// Elapsed time: 868 seconds
+maximizeView(PAResourceOtoP.PAViews_BASE_WORKSPACE, "BaseWorkspace"); // G (aH, cl)
+// WARNING: HEventQueue.dispatchEvent() is taking  1957 ms.
+floatFrame(PAResourceOtoP.PAViews_SCHEMATIC, "Schematic"); // az (aK, cl)
+// PAResourceOtoP.PAViews_SCHEMATIC: Schematic: float view
+maximizeFrame(PAResourceOtoP.PAViews_SCHEMATIC, "Schematic"); // az (aK, aM)
+// Elapsed time: 25 seconds
+dockFrame(PAResourceOtoP.PAViews_SCHEMATIC, "Schematic"); // az (aK, aM)
+maximizeFrame(PAResourceOtoP.PAViews_SCHEMATIC, "Schematic"); // az (aK, aM)
+// PAResourceOtoP.PAViews_SCHEMATIC: Schematic: dock view
+unMinimizeFrame(PAResourceOtoP.PAViews_NETLIST, "Netlist"); // az
+unMinimizeFrame(RDIResource.RDIViews_PROPERTIES, "Properties"); // az
+// RDIResource.RDIViews_PROPERTIES: Properties: close view
+// PAPropertyPanels.initPanels (u_clk_ila (clk_ila)) elapsed time: 0.6s
+// [GUI Memory]: 137 MB (+3784kb) [00:20:05]
+selectTree(PAResourceItoN.NetlistTreeView_NETLIST_TREE, "[top, u_clk_ila (clk_ila)]", 3, false); // bd (O, cl)
+selectTree(PAResourceItoN.NetlistTreeView_NETLIST_TREE, "[top, u_clk_ila (clk_ila)]", 3, false); // bd (O, cl)
+selectTree(PAResourceItoN.NetlistTreeView_NETLIST_TREE, "[top, u_clk_ila (clk_ila)]", 3, false, false, false, false, false, true); // bd (O, cl) - Double Click
+// Run Command: PAResourceCommand.PACommandNames_GOTO_DEFINITION
+collapseTree(PAResourceItoN.NetlistTreeView_NETLIST_TREE, "[top, u_clk_ila (clk_ila)]", 3); // bd (O, cl)
+// PAPropertyPanels.initPanels (u_fetcher_top (fetcher_top)) elapsed time: 0.2s
+selectTree(PAResourceItoN.NetlistTreeView_NETLIST_TREE, "[top, u_fetcher_top (fetcher_top)]", 4, false); // bd (O, cl)
+selectTree(PAResourceItoN.NetlistTreeView_NETLIST_TREE, "[top, u_fetcher_top (fetcher_top)]", 4, false); // bd (O, cl)
+selectTree(PAResourceItoN.NetlistTreeView_NETLIST_TREE, "[top, u_fetcher_top (fetcher_top)]", 4, false, false, false, false, false, true); // bd (O, cl) - Double Click
+// Run Command: PAResourceCommand.PACommandNames_GOTO_DEFINITION
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Project Summary", 0); // k (j, cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Schematic", 1); // k (j, cl)
+selectButton(PAResourceQtoS.SchematicView_TOGGLE_AUTOHIDE_PINS_FOR_SELECTED_CELLS, "Schematic_autohidepins"); // u (f, cl): FALSE
+selectMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // Z (q, cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // Z (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // Z (q, cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // Z (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // Z (q, cl)
+// Elapsed time: 14 seconds
+dismissMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // Z (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // Z (q, cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // Z (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // Z (q, cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // Z (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // Z (q, cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // Z (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // Z (q, cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // Z (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_WINDOW, "Window"); // Z (q, cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_WINDOW, "Window"); // Z (q, cl)
+selectMenu(RDIResource.MainWinMenuMgr_LAYOUT, "Layout"); // Z (q, cl)
+dismissMenu(RDIResource.MainWinMenuMgr_LAYOUT, "Layout"); // Z (q, cl)

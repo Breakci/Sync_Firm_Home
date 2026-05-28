@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Tue Jan 27 16:35:43 2026
+# Process ID: 5720
+# Current directory: C:/Users/DELL/Documents/Vivado/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent15040 C:\Users\DELL\Documents\Vivado\project_1\project_1.xpr
+# Log file: C:/Users/DELL/Documents/Vivado/project_1/vivado.log
+# Journal file: C:/Users/DELL/Documents/Vivado/project_1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/DELL/Documents/Vivado/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+close [ open C:/Users/DELL/Documents/Vivado/project_1/project_1.srcs/sources_1/new/dff.sv w ]
+add_files C:/Users/DELL/Documents/Vivado/project_1/project_1.srcs/sources_1/new/dff.sv
+update_compile_order -fileset sources_1
+close [ open C:/Users/DELL/Documents/Vivado/project_1/project_1.srcs/sources_1/new/ShiftRegister.sv w ]
+add_files C:/Users/DELL/Documents/Vivado/project_1/project_1.srcs/sources_1/new/ShiftRegister.sv
+update_compile_order -fileset sources_1
